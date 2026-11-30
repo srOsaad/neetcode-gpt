@@ -7,8 +7,7 @@ class Solution:
         if learning_rate == 0 or x == 0:
             return round(float(x),5)
 
-        while iterations > 0:
+        for _ in range(iterations):
             x = x - learning_rate * 2 * x
-            iterations -= 1
         
         return round(x,5)
