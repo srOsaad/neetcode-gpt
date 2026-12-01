@@ -9,4 +9,4 @@ class Solution:
         return np.round(np.matmul(X, weights), 5)
 
     def get_error(self, model_prediction: NDArray[np.float64], ground_truth: NDArray[np.float64]) -> float:
-        return round(np.mean((model_prediction - ground_truth) ** 2),5)
+        return round(np.mean(np.pow((model_prediction - ground_truth) , 2)),5)
